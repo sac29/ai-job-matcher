@@ -1,0 +1,39 @@
+# Logs and temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+venv/
+backend/venv/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build output directories
+frontend/dist/
+frontend/dist-ssr/
+frontend/.next/
+backend/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.local
